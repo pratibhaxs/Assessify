@@ -1,4 +1,4 @@
-# AssessIQ — Personalized Assessment Platform
+# Assessify — Personalized Assessment Platform
 
 ## Project Structure
 
